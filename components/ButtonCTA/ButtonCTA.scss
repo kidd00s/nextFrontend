@@ -1,0 +1,21 @@
+.ButtonCTA {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    padding: 1.25rem 2rem;
+    font-size: 1.125rem;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 var(--shadow-card);
+    background: var(--color-primary);
+    color: var(--text-light);
+    white-space: nowrap;
+
+    &:hover {
+        box-shadow: 0 var(--shadow-primary);
+    }
+}

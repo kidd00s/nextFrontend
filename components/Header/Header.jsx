@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ButtonCTA } from "../ButtonCTA/ButtonCTA";
 import "./Header.scss"
 
 export function Header() {
@@ -11,8 +12,7 @@ export function Header() {
                     <Link href="/about" className="header-nav__link">Блог</Link>
                     <Link href="/about" className="header-nav__link">Контакти</Link>
                 </nav>
-
-                <button className="header-test">Пройти тест</button>
+                <ButtonCTA />
             </div>
         </header>
     )

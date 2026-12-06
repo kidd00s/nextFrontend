@@ -1,0 +1,116 @@
+.form {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 4rem;
+    border-radius: 20px;
+    background: var(--color-primary-tint);
+
+    &-text {
+        display: flex;
+        flex-direction: column;
+        width: 40%;
+        gap: 20px;
+    }
+
+    &__title {
+        font-size: 2.25rem;
+        margin: 0;
+    }
+
+    &__subtitle {
+        color: var(--color-dark);
+        font-weight: 500;
+        font-size: 1.25rem;
+        opacity: 0.6;
+    }
+
+    &-row {
+        display: flex;
+        justify-content: space-around;
+        margin: 20px 0;
+
+        &__card {
+            width: 60px;
+        }
+    }
+
+    &-photo {
+        width: 100%;
+        height: 100%;
+    }
+
+    &-content {
+        background: var(--color-surface);
+        padding: 3rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border-radius: 30px;
+
+        &__send {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 1rem 2rem;
+            font-size: 0.875rem;
+            border-radius: 30px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 var(--shadow-card);
+            background: var(--color-primary);
+            color: var(--text-light);
+            white-space: nowrap;
+
+            &:hover {
+                box-shadow: 0 var(--shadow-primary);
+            }
+        }
+
+        &-text {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        &__title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--color-text)
+        }
+
+        &__subtitle {
+            font-size: 1rem;
+            font-weight: 500;
+            opacity: 0.6;
+        }
+
+        &-box {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+
+    }
+
+    &__input {
+        padding: 1rem;
+        border-radius: 12px;
+        flex-wrap: wrap;
+        border: 1px solid var(--color-text-muted);
+        font-size: 0.875rem;
+    }
+
+    &__message {
+        padding: 1rem;
+        border-radius: 12px;
+        flex-wrap: wrap;
+        border: 1px solid var(--color-text-muted);
+        font-size: 0.875rem;
+    }
+
+}
