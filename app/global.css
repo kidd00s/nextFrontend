@@ -5,6 +5,10 @@
     font-family: var(--font-montserrat);
 }
 
+html {
+    font-size: clamp(0.625rem, 0.6rem + 0.4vw, 1.5rem);
+}
+
 :root {
     /* Бренд / акцент */
     --color-primary: #ff7a45;
@@ -16,6 +20,7 @@
     /* заглушка фото */
 
     /* Фони */
+    --sidebar-bg: #966a35;
     --color-bg: #fdf9f4;
     /* основний кремовий фон */
     --color-bg-alt: #f3efe4;
@@ -63,7 +68,7 @@
 
 .container {
     width: 100%;
-    max-width: 1440px;
+    max-width: 2200px;
     margin: 0 auto;
     padding: 0 12px;
     display: flex;
@@ -86,7 +91,7 @@ section {
 }
 
 .subtitle {
-    font-size: 1.25rem;
+    font-size: 1rem;
     font-weight: 800;
     color: var(--color-primary-hover);
     text-transform: uppercase;
@@ -96,7 +101,7 @@ section {
 
 .title {
     width: fit-content;
-    font-size: 2.5rem;
+    font-size: 2rem;
     font-weight: 900;
     color: var(--color-text);
     margin: 1rem 0;
@@ -106,6 +111,7 @@ section {
     color: var(--text-light);
     opacity: 0.8;
     font-weight: 500;
+    font-size: 0.875rem;
 }
 
 .logo {
@@ -119,4 +125,39 @@ section {
 
 .logo-dot {
     color: var(--color-primary);
+}
+
+.desktop-layout {
+    display: block;
+}
+
+.mobile-layout {
+    display: none;
+}
+
+
+@media (max-width: 2800px) {
+    .container {
+        max-width: 1800px;
+    }
+}
+
+@media (max-width: 1580px) {
+    .container {
+        padding: 0 4rem;
+    }
+
+    .btns-row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 832px) {
+    .desktop-layout {
+        display: none;
+    }
+
+    .mobile-layout {
+        display: block;
+    }
 }

@@ -12,7 +12,10 @@ export function Header() {
                     <Link href="/about" className="header-nav__link">Блог</Link>
                     <Link href="/about" className="header-nav__link">Контакти</Link>
                 </nav>
-                <ButtonCTA />
+
+                <div className="btns-row header-btns-row">
+                    <ButtonCTA />
+                </div>
             </div>
         </header>
     )

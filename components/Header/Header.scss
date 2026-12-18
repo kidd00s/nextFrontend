@@ -2,6 +2,14 @@
     padding: 12px 0;
     border-bottom: 1px solid var(--color-border);
 
+    &-btns-row {
+        margin: 0;
+    }
+
+    &-btns-row {
+        padding: 0;
+    }
+
     &-container {
         display: flex;
         justify-content: space-between;
@@ -15,7 +23,8 @@
     }
 
     &-nav__link {
-        font-size: 1.25rem;
+        white-space: nowrap;
+        font-size: 1rem;
         font-weight: 500;
         color: var(--color-dark);
         text-decoration: none;

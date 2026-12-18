@@ -7,12 +7,6 @@
             display: flex;
             gap: 100px;
             justify-content: space-between;
-            padding: 50px 0;
-        }
-
-        &-photo-block {
-            width: 50%;
-
         }
 
         &-photo {
@@ -24,6 +18,11 @@
             border-radius: 1.5rem;
             object-fit: cover;
             object-position: 50% 0;
+
+            &-block {
+                width: 50%;
+
+            }
         }
 
         &-content {
@@ -31,19 +30,41 @@
             flex-direction: column;
             gap: 20px;
             width: 40%;
-        }
 
-        &-content__subtitle {
-            font-size: 0.875rem;
-            font-weight: 700;
-            color: var(--color-primary);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--color-primary-tint);
-            padding: 0.5rem 1rem;
-            width: fit-content;
-            border-radius: 30px;
+
+            &__subtitle {
+                font-size: 0.75rem;
+                font-weight: 700;
+                color: var(--color-primary);
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                background: var(--color-primary-tint);
+                padding: 0.5rem 1rem;
+                width: fit-content;
+                border-radius: 30px;
+            }
+
+
+            &__title {
+                font-size: 2.5rem;
+                font-weight: 900;
+                margin: 2rem 0;
+                max-width: 600px;
+            }
+
+            &__text {
+                font-size: 1rem;
+                line-height: 1.5;
+                opacity: 0.8;
+                flex-wrap: wrap;
+                color: var(--color-text);
+            }
+
+            &-row {
+                display: flex;
+                gap: 50px;
+            }
         }
 
         &-dot {
@@ -54,64 +75,57 @@
             border-radius: 50%;
         }
 
-        &-content__title {
-            font-size: 3.25rem;
-            font-weight: 900;
-            margin: 2rem 0;
-            max-width: 600px;
-        }
-
-        &-content__text {
-            font-size: 1.25rem;
-            line-height: 1.5;
-            opacity: 0.8;
-            flex-wrap: wrap;
-            color: var(--color-text);
-        }
-
-        &-content-row {
-            display: flex;
-            gap: 50px;
-        }
-
         &-card {
             display: flex;
             flex-direction: column;
 
             &__number {
-                font-size: 2.25rem;
+                font-size: 1.75rem;
                 font-weight: 800;
                 color: var(--color-text);
             }
 
             &__text {
-                font-size: 1rem;
-                opacity: 0.7;
+                font-size: 0.875rem;
+                opacity: 0.6;
             }
         }
 
 
     }
 
+    @media (max-width: 832px) {
+        .about {
+            height: 100dvh;
+        }
+    }
+
     @media (max-width: 1260px) {
         .about {
             & .container {
                 flex-direction: column-reverse;
-                justify-content: center;
+                justify-content: space-around;
                 align-items: center;
             }
 
             &-content {
                 width: 100%;
+                gap: 0;
+
+                &__text {
+                    width: 60%;
+                    flex-wrap: wrap;
+                }
             }
 
             &-photo-block {
-                height: 300px;
+                height: 40%;
                 width: 100%;
             }
 
             &-photo {
                 object-position: top;
+
             }
 
 
@@ -126,7 +140,6 @@
         &-content {
             display: flex;
             flex-direction: column;
-            gap: 10px;
             width: 45%;
 
             &__title {
@@ -138,10 +151,10 @@
             width: 50%;
             display: flex;
             flex-direction: column;
-            gap: 1.5rem;
+            justify-content: space-between;
 
             &__part {
-                font-size: 1.125rem;
+                font-size: 1rem;
                 color: var(--color-text);
                 font-weight: 600;
                 line-height: 1.5;
@@ -161,7 +174,7 @@
             background: var(--text-light);
             color: var(--color-text-muted);
             padding: 0.75rem 1.25rem;
-            font-size: 0.875rem;
+            font-size: 0.75rem;
             font-weight: 600;
             border-radius: 1.5rem;
         }
@@ -175,7 +188,7 @@
         }
 
         &__title {
-            margin-bottom: 3rem;
+            margin-bottom: 2rem;
         }
 
         &-box {
@@ -190,7 +203,7 @@
                 background: var(--color-surface);
                 border: 1px solid var(--color-border);
                 border-radius: 20px;
-                padding: 28px 26px 32px;
+                padding: 28px 26px;
                 display: flex;
                 flex-direction: column;
                 width: 30%;
@@ -204,15 +217,15 @@
             }
 
             &__title {
-                font-size: 1.1rem;
+                font-size: 1rem;
                 font-weight: 700;
                 color: var(--color-text);
-                margin-bottom: 10px;
+                margin-bottom: 0.5rem;
             }
 
             &__subtitle {
-                font-size: 0.9rem;
-                line-height: 1.6;
+                font-size: 0.8rem;
+                line-height: 1.4;
                 color: var(--color-text);
                 opacity: 0.9;
             }
@@ -220,9 +233,9 @@
 
             &__icon {
                 display: block;
-                width: 48px;
-                height: 48px;
-                padding: 12px; // icon draws at 24px inside the 48px tile
+                width: 3rem;
+                height: 3rem;
+                padding: 0.75rem;
                 box-sizing: border-box;
                 margin-bottom: 20px; // remove if your card already adds spacing
                 border-radius: 12px;
@@ -261,6 +274,16 @@
                 // steel blue
             }
 
+        }
+    }
+
+    @media (max-width: 679px) {
+        .pros {
+            &-box {
+                &-card {
+                    width: 100%;
+                }
+            }
         }
     }
 
@@ -336,14 +359,16 @@
             &__subtitle {
                 font-size: 1.125rem;
                 font-weight: 600;
-                opacity: 0.9;
-                color: var(--timeline-text-muted);
+                opacity: 0.8;
+                color: var(--text-light);
             }
 
             &__text {
                 font-size: 1rem;
                 font-weight: 400;
+                color: var(--text-light);
                 opacity: 0.6;
+                text-wrap: nowrap;
             }
         }
 
@@ -357,6 +382,27 @@
         }
 
 
+    }
+
+    @media (max-width: 1020px) {
+        .levels {
+            &-step {
+                &__title {
+                    font-size: 1rem;
+                }
+
+                &__subtitle {
+                    font-size: 0.875rem;
+                    opacity: 1;
+                }
+
+                &__text {
+                    font-size: 0.7rem;
+                    font-weight: 500;
+                    opacity: 0.8;
+                }
+            }
+        }
     }
 
     .reviews {
@@ -436,5 +482,53 @@
             width: 26px;
             border-radius: 6px;
         }
+    }
+
+    .request {
+
+        & .container {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            padding: 4rem;
+            border-radius: 20px;
+            background: var(--color-primary-tint);
+        }
+
+        &-text {
+            display: flex;
+            flex-direction: column;
+            width: 40%;
+            gap: 20px;
+
+        }
+
+        &__title {
+            font-size: 2.25rem;
+            margin: 0;
+        }
+
+        &__subtitle {
+            color: var(--color-dark);
+            font-weight: 500;
+            font-size: 1.25rem;
+            opacity: 0.6;
+        }
+
+        &-row {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+
+            &__card {
+                width: 60px;
+            }
+        }
+
+        &-photo {
+            width: 100%;
+            height: 100%;
+        }
+
     }
 }

@@ -39,7 +39,15 @@ export function About() {
                 </div>
 
                 <div className="about-photo-block">
-                    <Image loading="eager" src="/img/max_photo.png" width={320} height={640} alt="max_photo" className="about-photo" />
+                    <Image
+                        src="/img/max_photo.png"
+                        width={800}
+                        height={1000}
+                        sizes="(min-width: 900px) 560px, 360px"
+                        priority
+                        alt="Max, викладач англійської"
+                        className="about-photo"
+                    />
                 </div>
             </div>
         </section>

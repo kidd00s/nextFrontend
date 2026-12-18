@@ -1,5 +1,4 @@
 import { ButtonCTA } from "@/components/ButtonCTA/ButtonCTA";
-import { ButtonToTest } from "@/components/ButtonToTest/ButtonToTest";
 
 export function Pros() {
     return (
@@ -28,11 +27,11 @@ export function Pros() {
                             <path d="M12 8v8M8 12h8" />
                         </svg>
 
-                        <p className="pros-box__title">Індивідуальний план</p>
+                        <p className="pros-box__title">Практична англійська</p>
 
                         <p className="pros-box__subtitle">
-                            Програма під ваші цілі — від нуля до
-                            впевненого рівня.
+                            Реальні розмовні ситуації замість
+                            зубріння правил.
                         </p>
                     </div>
 
@@ -42,11 +41,11 @@ export function Pros() {
                             <path d="M8 20h8M12 16v4" />
                         </svg>
 
-                        <p className="pros-box__title">Індивідуальний план</p>
+                        <p className="pros-box__title">Інтерактивні уроки</p>
 
                         <p className="pros-box__subtitle">
-                            Програма під ваші цілі — від нуля до
-                            впевненого рівня.
+                            Ігри, квізи та живе спілкування на
+                            кожному занятті.
                         </p>
                     </div>
 
@@ -55,11 +54,11 @@ export function Pros() {
                             <path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8" />
                         </svg>
 
-                        <p className="pros-box__title">Індивідуальний план</p>
+                        <p className="pros-box__title">Сучасні інструменти</p>
 
                         <p className="pros-box__subtitle">
-                            Програма під ваші цілі — від нуля до
-                            впевненого рівня.
+                            Quizlet, Wordwall, Miro, Kahoot та інші
+                            платформи.
                         </p>
                     </div>
 
@@ -69,11 +68,11 @@ export function Pros() {
                             <path d="M12 7v5l3 2" />
                         </svg>
 
-                        <p className="pros-box__title">Індивідуальний план</p>
+                        <p className="pros-box__title">Гнучкий графік</p>
 
                         <p className="pros-box__subtitle">
-                            Програма під ваші цілі — від нуля до
-                            впевненого рівня.
+                            Заняття у зручний для вас час, з будь-
+                            якої точки світу.
                         </p>
                     </div>
 
@@ -82,11 +81,11 @@ export function Pros() {
                             <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
                         </svg>
 
-                        <p className="pros-box__title">Індивідуальний план</p>
+                        <p className="pros-box__title">Підтримка між уроками</p>
 
                         <p className="pros-box__subtitle">
-                            Програма під ваші цілі — від нуля до
-                            впевненого рівня.
+                            Відповідаю на питання та допомагаю з
+                            домашніми завданнями.
                         </p>
                     </div>
                 </div>

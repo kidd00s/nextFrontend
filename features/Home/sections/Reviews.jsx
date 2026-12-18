@@ -49,7 +49,9 @@ export function Reviews() {
                 <div className="reviews-row">
                     <p className="title">Що кажуть студенти</p>
 
-                    <ButtonCTA />
+                    <div className="btns-row">
+                        <ButtonCTA />
+                    </div>
                 </div>
 
 
