@@ -16,12 +16,11 @@
             object-fit: cover;
             border: 1px dashed var(--border-color);
             border-radius: 1.5rem;
-            object-fit: cover;
-            object-position: 50% 0;
 
             &-block {
                 width: 50%;
-
+                aspect-ratio: 4 / 5;
+                z-index: 1;
             }
         }
 
@@ -94,14 +93,10 @@
 
     }
 
-    @media (max-width: 832px) {
-        .about {
-            height: 100dvh;
-        }
-    }
-
     @media (max-width: 1260px) {
         .about {
+            min-height: 100dvh;
+
             & .container {
                 flex-direction: column-reverse;
                 justify-content: space-around;
@@ -119,13 +114,20 @@
             }
 
             &-photo-block {
-                height: 40%;
                 width: 100%;
+                z-index: 1;
+                display: inline;
+                aspect-ratio: 2 / 1;
             }
 
             &-photo {
-                object-position: top;
-
+                z-index: 2;
+                width: 100%;
+                height: auto;
+                aspect-ratio: 2 / 1;
+                border: 1px dashed var(--border-color);
+                border-radius: 1.5rem;
+                object-position: center 16%;
             }
 
 

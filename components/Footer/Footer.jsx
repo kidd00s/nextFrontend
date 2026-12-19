@@ -30,10 +30,10 @@ export function Footer() {
                         <p className="footer-title footer-main">Контакти</p>
 
                         <div className="footer-box">
-                            <Link href="/" className="footer-box__link">Email</Link>
-                            <Link href="/" className="footer-box__link">Telegram</Link>
-                            <Link href="/" className="footer-box__link">Instagram</Link>
-                            <Link href="/" className="footer-box__link">WhatsApp</Link>
+                            <Link href="mailto:rirader222@gmail.com" className="footer-box__link">Email</Link>
+                            <Link href="https://t.me/postmortema" className="footer-box__link">Telegram</Link>
+                            <Link href="https://www.instagram.com/tryna_be_patient" className="footer-box__link">Instagram</Link>
+                            <Link href="https://wa.me/380964785183" className="footer-box__link">WhatsApp</Link>
                         </div>
                     </div>
                 </div>

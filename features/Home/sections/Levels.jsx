@@ -44,11 +44,6 @@ export function Levels() {
                         <p className="levels-step__text">За потреби</p>
                     </div>
 
-                    <div className="levels-step">
-                        <p className="levels-step__title">C2</p>
-                        <p className="levels-step__subtitle">Досконалий</p>
-                        <p className="levels-step__text">Вільне володіння</p>
-                    </div>
                 </div>
 
                 <div className="btns-row">

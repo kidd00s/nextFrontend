@@ -21,15 +21,15 @@ export function Request() {
                     </p>
 
                     <div className="request-row">
-                        <Link href="/" className="request-row__card">
+                        <Link href="https://t.me/postmortema" className="request-row__card">
                             <Image loading="eager" src="/img/telegram.svg" width={50} height={50} alt="Telegram" className="request-photo" />
                         </Link>
 
-                        <Link href="/" className="request-row__card">
+                        <Link href="https://www.instagram.com/tryna_be_patient" className="request-row__card">
                             <Image loading="eager" src="/img/instagram.svg" width={50} height={50} alt="Instagram" className="request-photo" />
                         </Link>
 
-                        <Link href="/" className="request-row__card">
+                        <Link href="https://wa.me/380964785183" className="request-row__card">
                             <Image loading="eager" src="/img/whatsapp.svg" width={50} height={50} alt="Whatsapp" className="request-photo" />
                         </Link>
                     </div>
