@@ -90,9 +90,7 @@ export function Pros() {
                     </div>
                 </div>
 
-                <div className="btns-row">
-                    <ButtonCTA />
-                </div>
+                <ButtonCTA />
             </div>
         </section>
 

@@ -23,12 +23,28 @@ function PhotoSwiper() {
             modules={[Navigation, Pagination, Autoplay]}
             loop
             grabCursor
-            navigation
-            pagination={{ clickable: true }}
-            slidesPerView={3}
-            spaceBetween={24}
             centeredSlides
+            pagination={{ clickable: true }}
             autoplay={{ delay: 3000, disableOnInteraction: false, pauseOnMouseEnter: true }}
+            // default = mobile (smallest screens)
+            slidesPerView="auto"
+            spaceBetween={-500}
+            navigation
+            direction="vertical"
+            breakpoints={{
+                // min-width: 768px
+                680: {
+                    slidesPerView: 2,
+                    spaceBetween: 16,
+                    direction: "horizontal"
+                },
+                // min-width: 1024px
+                1024: {
+                    slidesPerView: 3,
+                    spaceBetween: 24,
+                    direction: "horizontal"
+                },
+            }}
         >
             {photos.map((src) => (
                 <SwiperSlide className="swiper-slide" key={src}>
@@ -44,13 +60,15 @@ export function Reviews() {
     return (
         <section className="reviews">
             <div className="container">
-                <p className="subtitle">ВІДГУКИ</p>
+                <div className="reviews-content">
+                    <p className="subtitle">ВІДГУКИ</p>
 
-                <div className="reviews-row">
-                    <p className="title">Що кажуть студенти</p>
+                    <div className="reviews-row">
+                        <p className="title">Що кажуть студенти</p>
 
-                    <div className="btns-row">
-                        <ButtonCTA />
+                        <div className="btns-row">
+                            <ButtonCTA />
+                        </div>
                     </div>
                 </div>
 

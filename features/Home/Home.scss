@@ -46,17 +46,16 @@
 
 
             &__title {
-                font-size: 2.5rem;
+                font-size: 3.75rem;
                 font-weight: 900;
                 margin: 2rem 0;
                 max-width: 600px;
             }
 
             &__text {
-                font-size: 1rem;
+                font-size: 1.5rem;
                 line-height: 1.5;
                 opacity: 0.8;
-                flex-wrap: wrap;
                 color: var(--color-text);
             }
 
@@ -198,6 +197,7 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
+            margin-bottom: 40px;
             gap: 24px;
 
 
@@ -298,9 +298,21 @@
             justify-content: center;
         }
 
-        &__title {
-            color: var(--color-surface)
+        &-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
         }
+
+        .btns-row {
+            display: none;
+        }
+
+        &__title {
+            color: var(--color-surface);
+        }
+
 
         &__text {
             color: var(--text-light);
@@ -342,7 +354,7 @@
 
 
 
-            &__title {
+            &__level {
                 color: var(--timeline-text-muted);
                 display: flex;
                 align-items: center;
@@ -358,14 +370,14 @@
                 height: var(--dot-size);
             }
 
-            &__subtitle {
+            &__title {
                 font-size: 1.125rem;
                 font-weight: 600;
                 opacity: 0.8;
                 color: var(--text-light);
             }
 
-            &__text {
+            &__subtitle {
                 font-size: 1rem;
                 font-weight: 400;
                 color: var(--text-light);
@@ -384,6 +396,72 @@
         }
 
 
+    }
+
+    @media (max-width: 509px) {
+        .levels {
+            &__title {
+                font-size: 2.25rem;
+            }
+
+            &__text {
+                font-size: 0.9rem;
+            }
+        }
+    }
+
+    @media (max-width: 679px) {
+        .levels {
+
+            & .container {
+                flex-direction: row-reverse;
+            }
+
+            &-content {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-end;
+                text-align: end;
+                margin-bottom: 0;
+            }
+
+            &-timeline {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .btns-row {
+                display: flex;
+                width: 100%;
+            }
+
+            &-step {
+                display: flex;
+                align-items: center;
+                justify-content: start;
+                flex-direction: row;
+                gap: 1rem;
+                flex: 1;
+                position: relative;
+
+                &:not(:last-child)::before {
+                    content: "";
+                    position: absolute;
+                    top: calc(var(--dot-size) / 2);
+                    left: calc(var(--dot-size) / 2);
+                    height: 100%;
+                    width: 2px;
+                    background: var(--line-color);
+                    z-index: 1;
+                }
+            }
+
+            &-description {
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+            }
+        }
     }
 
     @media (max-width: 1020px) {
@@ -486,6 +564,36 @@
         }
     }
 
+    @media (max-width: 679px) {
+        .reviews {
+            & .container {
+                flex-direction: row;
+            }
+
+            &-row {
+                flex-direction: column;
+                align-items: start;
+            }
+        }
+
+        .swiper {
+            height: 500px;
+        }
+
+        .photo-swiper .swiper-slide {
+            height: auto;
+        }
+
+        .swiper-button-prev,
+        .swiper-button-next {
+            display: none;
+        }
+
+        .swiper-pagination {
+            display: none !important;
+        }
+    }
+
     .request {
 
         & .container {
@@ -519,7 +627,7 @@
 
         &-row {
             display: flex;
-            justify-content: space-around;
+            gap: 100px;
             margin: 20px 0;
 
             &__card {
